@@ -1,0 +1,11 @@
+---
+import Event from '@/datas/event.json';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LinksPage from '@/views/LinksPage';
+
+const description = `Semua link penting ${Event.name}: pendaftaran, referensi ide, website, dan kontak panitia.`;
+---
+
+<BaseLayout title={`Links - ${Event.name}`} description={description}>
+    <LinksPage client:load />
+</BaseLayout>

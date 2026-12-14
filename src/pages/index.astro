@@ -1,0 +1,11 @@
+---
+import Event from '@/datas/event.json';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import WelcomePage from '@/views/WelcomePage';
+
+const description = `${Event.name} - ${Event.theme}. Bootcamp 3 hari Primakara University untuk membangun startup dari ide hingga pitching. ${Event.date}, ${Event.venue}.`;
+---
+
+<BaseLayout title={Event.name} description={description}>
+    <WelcomePage client:load />
+</BaseLayout>
