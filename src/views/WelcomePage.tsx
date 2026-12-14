@@ -13,7 +13,7 @@ import FAQDatas from '@/datas/faq.json';
 import PeopleDatas from '@/datas/people.json';
 import RundownDatas from '@/datas/rundown.json';
 import { sponsorHref, whatsappLink } from '@/lib/event';
-import type { SponsorProps } from '@/types';
+import type { PersonProps, SponsorProps } from '@/types';
 import { AcademicCapIcon, BookOpenIcon, CalendarIcon, MapPinIcon, TrophyIcon, UserGroupIcon } from '@heroicons/react/24/outline';
 import { ReactLenis } from 'lenis/react';
 import { FacebookIcon, InstagramIcon, YoutubeIcon } from 'lucide-react';
@@ -24,6 +24,14 @@ const GALLERY_IMAGES = [1, 2, 3, 4, 5, 6, 7, 1, 2, 3];
 const sponsors: SponsorProps[] = PeopleDatas.sponsors;
 const mediaPartners: SponsorProps[] = PeopleDatas.mediaPartners;
 const hasPartners = sponsors.length > 0 || mediaPartners.length > 0;
+
+// Until the line-up is final (event.json "announcePeople"), every card stays a "Segera Diumumkan" placeholder.
+const lineup = (people: PersonProps[], label: string): PersonProps[] =>
+    Event.announcePeople ? people : people.map(() => ({ name: '', role: label, image: '', link: '' }));
+const speakers = lineup(PeopleDatas.speakers, 'Narasumber');
+const mentors = lineup(PeopleDatas.mentors, 'Mentor');
+const judges = lineup(PeopleDatas.judges, 'Juri');
+const sharingSession = lineup(PeopleDatas.sharingSession, 'Sharing Session');
 
 export default function WelcomePage() {
     const homeSection = useRef<HTMLDivElement>(null);
@@ -179,7 +187,7 @@ export default function WelcomePage() {
                         </div>
                         {/* MENTOR LIST */}
                         <div className="mt-6 grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3">
-                            {PeopleDatas.speakers.map((speaker, index) => (
+                            {speakers.map((speaker, index) => (
                                 <MentorCard key={index} {...speaker} />
                             ))}
                         </div>
@@ -270,7 +278,7 @@ export default function WelcomePage() {
 
                         {/* MENTOR LIST */}
                         <div className="mt-6 grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3">
-                            {PeopleDatas.mentors.map((mentor, index) => (
+                            {mentors.map((mentor, index) => (
                                 <MentorCard key={index} {...mentor} />
                             ))}
                         </div>
@@ -293,7 +301,7 @@ export default function WelcomePage() {
                         </div>
                         {/* JUDGE LIST */}
                         <div className="mt-6 grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3">
-                            {PeopleDatas.judges.map((judge, index) => (
+                            {judges.map((judge, index) => (
                                 <MentorCard key={index} {...judge} />
                             ))}
                         </div>
@@ -314,7 +322,7 @@ export default function WelcomePage() {
                         </p>
                         {/* SHARING SESSION LIST */}
                         <div className="mt-6 grid w-full grid-cols-1 items-stretch gap-4 sm:grid-cols-2 md:grid-cols-3">
-                            {PeopleDatas.sharingSession.map((person, index) => (
+                            {sharingSession.map((person, index) => (
                                 <MentorCard key={index} {...person} />
                             ))}
                         </div>
@@ -323,53 +331,55 @@ export default function WelcomePage() {
                 {/* SHARING SESSION SECTION */}
 
                 {/* SCHEDULE SECTION */}
-                <section ref={scheduleSection} className="relative flex w-full flex-col items-center justify-center">
-                    <div className="max-w-9xl flex w-full flex-col items-center justify-start gap-4 px-6 py-10 sm:px-12 sm:py-16 md:px-16 md:py-24">
-                        {/* HEAD SECTION */}
-                        <div className="flex w-full flex-col items-start justify-between gap-6 md:flex-row md:items-end">
-                            <div className="flex max-w-[678px] flex-col items-start justify-start gap-4">
-                                <p className="font-space text-xs text-white opacity-70 sm:text-sm md:text-base">Event's Schedule</p>
-                                <h2 className="font-space mb-3 text-3xl font-bold text-white sm:text-4xl md:text-5xl">
-                                    Your Startup Camp Schedule and <span className="text-gray-200 underline">Daily Flow</span>
-                                </h2>
+                {Event.showSchedule && (
+                    <section ref={scheduleSection} className="relative flex w-full flex-col items-center justify-center">
+                        <div className="max-w-9xl flex w-full flex-col items-center justify-start gap-4 px-6 py-10 sm:px-12 sm:py-16 md:px-16 md:py-24">
+                            {/* HEAD SECTION */}
+                            <div className="flex w-full flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+                                <div className="flex max-w-[678px] flex-col items-start justify-start gap-4">
+                                    <p className="font-space text-xs text-white opacity-70 sm:text-sm md:text-base">Event's Schedule</p>
+                                    <h2 className="font-space mb-3 text-3xl font-bold text-white sm:text-4xl md:text-5xl">
+                                        Your Startup Camp Schedule and <span className="text-gray-200 underline">Daily Flow</span>
+                                    </h2>
+                                </div>
+                                <Button>Daftar Sekarang</Button>
                             </div>
-                            <Button>Daftar Sekarang</Button>
+                            {/* SCHEDULE TABLE */}
+                            {RundownDatas.map((rundowndData, key) => (
+                                <Accordion
+                                    type="single"
+                                    collapsible
+                                    className="w-full"
+                                    defaultValue={key === 0 ? `rundown-item-${key}` : undefined}
+                                    key={key}
+                                >
+                                    <AccordionItem value={`rundown-item-${key}`}>
+                                        <ScheduleTable key={key}>
+                                            <ScheduleTableHead>
+                                                <AccordionTrigger className="py-0 text-sm sm:text-base md:text-lg">
+                                                    {rundowndData.title} Schedule
+                                                </AccordionTrigger>
+                                            </ScheduleTableHead>
+                                            <AccordionContent>
+                                                <div className="flex w-full flex-col gap-2">
+                                                    {rundowndData.data.map((data, index) => (
+                                                        <ScheduleTableItem
+                                                            key={index}
+                                                            time={data.time}
+                                                            total={data.duration}
+                                                            title={data.activity}
+                                                            description={data.description}
+                                                        />
+                                                    ))}
+                                                </div>
+                                            </AccordionContent>
+                                        </ScheduleTable>
+                                    </AccordionItem>
+                                </Accordion>
+                            ))}
                         </div>
-                        {/* SCHEDULE TABLE */}
-                        {RundownDatas.map((rundowndData, key) => (
-                            <Accordion
-                                type="single"
-                                collapsible
-                                className="w-full"
-                                defaultValue={key === 0 ? `rundown-item-${key}` : undefined}
-                                key={key}
-                            >
-                                <AccordionItem value={`rundown-item-${key}`}>
-                                    <ScheduleTable key={key}>
-                                        <ScheduleTableHead>
-                                            <AccordionTrigger className="py-0 text-sm sm:text-base md:text-lg">
-                                                {rundowndData.title} Schedule
-                                            </AccordionTrigger>
-                                        </ScheduleTableHead>
-                                        <AccordionContent>
-                                            <div className="flex w-full flex-col gap-2">
-                                                {rundowndData.data.map((data, index) => (
-                                                    <ScheduleTableItem
-                                                        key={index}
-                                                        time={data.time}
-                                                        total={data.duration}
-                                                        title={data.activity}
-                                                        description={data.description}
-                                                    />
-                                                ))}
-                                            </div>
-                                        </AccordionContent>
-                                    </ScheduleTable>
-                                </AccordionItem>
-                            </Accordion>
-                        ))}
-                    </div>
-                </section>
+                    </section>
+                )}
                 {/* SCHEDULE SECTION */}
 
                 {/* SPONSOR SECTION */}
@@ -552,12 +562,14 @@ export default function WelcomePage() {
                                     >
                                         Narasumber & Mentor
                                     </button>
-                                    <button
-                                        onClick={() => scrollToSection('schedule')}
-                                        className="font-base font-space text-left text-xs text-white opacity-70 hover:opacity-100 sm:text-sm md:text-base"
-                                    >
-                                        Jadwal Acara
-                                    </button>
+                                    {Event.showSchedule && (
+                                        <button
+                                            onClick={() => scrollToSection('schedule')}
+                                            className="font-base font-space text-left text-xs text-white opacity-70 hover:opacity-100 sm:text-sm md:text-base"
+                                        >
+                                            Jadwal Acara
+                                        </button>
+                                    )}
                                     <button
                                         onClick={() => scrollToSection('sponsor')}
                                         className="font-base font-space text-left text-xs text-white opacity-70 hover:opacity-100 sm:text-sm md:text-base"

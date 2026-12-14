@@ -10,7 +10,7 @@ const NAV_ITEMS = [
     { id: 'benefits', label: 'Why Join' },
     { id: 'speakers', label: 'Valuable Speakers' },
     { id: 'mentors', label: 'Our Mentors' },
-    { id: 'schedule', label: 'Event Timeline' },
+    ...(Event.showSchedule ? [{ id: 'schedule', label: 'Event Timeline' }] : []),
     { id: 'sponsor', label: 'Sponsors' },
     { id: 'faq', label: 'FAQ' },
 ];

@@ -6,6 +6,8 @@
     "venue": "Aula Lt. 4 Primakara University",
     "teamSize": "Untuk 4 - 5 orang per tim",
     "registrationUrl": "",
+    "announcePeople": false,
+    "showSchedule": false,
     "registrationMessage": "Halo kak, saya ingin mendaftar Bali Startup Camp 2026",
     "helpMessage": "Halo kak, saya perlu bantuan terkait BSC 2026",
     "sponsorMessage": "Halo kak, saya tertarik menjadi sponsor / media partner BSC 2026",
