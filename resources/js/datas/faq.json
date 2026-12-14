@@ -1,15 +1,19 @@
 [
     {
-        "question": "Apa itu Bali Startup Camp 2025?",
-        "answer": "Bali Startup Camp 2025 adalah program tahunan Primakara University yang membantu mahasiswa membangun startup dari tahap ide hingga pitching selama tiga hari intensif."
+        "question": "Apa itu Bali Startup Camp 2026?",
+        "answer": "Bali Startup Camp 2026 adalah penyelenggaraan ke-11 Bali Startup Camp dari Primakara University, bootcamp 3 hari untuk membangun startup dari ide hingga pitching. Tema tahun ini \"Ideas to Reality\"."
     },
     {
-        "question": "Bali Startup Camp 2025 diselenggarakan di mana?",
-        "answer": "Bali Startup Camp 2025 akan diselenggarakan secara langsung di Primakara University, Bali."
+        "question": "Bali Startup Camp 2026 diselenggarakan di mana?",
+        "answer": "Bali Startup Camp 2026 diselenggarakan di Aula Lt. 4 Primakara University pada 8 - 10 Januari 2027, didahului Technical Meeting pada Senin, 4 Januari 2027."
     },
     {
         "question": "Dalam satu tim terdiri dari berapa orang?",
-        "answer": "Satu tim terdiri dari maksimal lima orang dengan peran berbeda seperti hustler, hacker, dan designer."
+        "answer": "Satu tim terdiri dari 4 - 5 orang dengan peran berbeda: Hacker (IT/programmer), Hipster (desain/UI/UX), dan Hustler (bisnis/marketing/finance)."
+    },
+    {
+        "question": "Berapa biaya pendaftarannya?",
+        "answer": "Biaya pendaftaran Rp160.000 per peserta, sudah termasuk konsumsi 3 hari, snack, coffee break, name tag, dan baju peserta."
     },
     {
         "question": "Apakah ide startup boleh sama dengan tim lain?",
@@ -24,7 +28,7 @@
         "answer": "Peserta yang bekerja diperbolehkan mengikuti acara dengan melakukan konfirmasi terlebih dahulu melalui contact person."
     },
     {
-        "question": "Apa saja benefit mengikuti Bali Startup Camp 2025?",
-        "answer": "Peserta akan mendapatkan mentoring dari startup owner, materi eksklusif, relasi luas, dan hadiah jutaan rupiah."
+        "question": "Apa saja benefit mengikuti Bali Startup Camp 2026?",
+        "answer": "Peserta mendapat workshop, mentoring langsung dari praktisi startup, relasi, serta uang tunai dan sertifikat untuk Juara I, II, dan III."
     }
 ]

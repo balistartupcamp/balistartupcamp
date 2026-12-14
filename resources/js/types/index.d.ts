@@ -24,6 +24,20 @@ export interface User {
 
 export interface ButtonProps {
     children: ReactNode;
+    href?: string;
+}
+
+export interface PersonProps {
+    name: string;
+    role: string;
+    image: string;
+    link?: string;
+}
+
+export interface SponsorProps {
+    name: string;
+    logo: string;
+    url?: string;
 }
 
 export interface ShceduleTableItemProps {

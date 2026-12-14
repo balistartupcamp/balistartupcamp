@@ -1,0 +1,96 @@
+{
+    "speakers": [
+        {
+            "name": "I Wayan Indra Adhi Suputra, S.Kom.",
+            "role": "Founder, Djoin.id",
+            "image": "/assets/nmj/i_wayan_indra_adhi_suputra_s_kom_.webp",
+            "link": "https://djoin.id"
+        },
+        {
+            "name": "Erlangga Bayu",
+            "role": "Narasumber",
+            "image": "",
+            "link": ""
+        },
+        {
+            "name": "",
+            "role": "Narasumber",
+            "image": "",
+            "link": ""
+        }
+    ],
+    "mentors": [
+        {
+            "name": "Ayu Satya Kartika, S.E., S.S., M.Sc.",
+            "role": "Business Development, Primakara University",
+            "image": "/assets/nmj/ayu_satya_kartika_1x.webp",
+            "link": "https://primakara.ac.id/"
+        },
+        {
+            "name": "Gede Rama Pradana Suharma Yuda Putra",
+            "role": "Founder, PT Sarana Digital Solusindo",
+            "image": "/assets/nmj/gede_rama_pradana_suharma_yuda_putra_1x.webp",
+            "link": "https://www.linkedin.com/in/gede-rama-pradana"
+        },
+        {
+            "name": "I Made Sume Mertha, S.Kom.",
+            "role": "Founder, SK Revenue Growth",
+            "image": "/assets/nmj/i_made_sume_mertha_1x.webp",
+            "link": ""
+        },
+        {
+            "name": "Ida Bagus Ardhi Putra, S.Kom., M.Pd.",
+            "role": "Direktur, Inkubator Bisnis Primakara",
+            "image": "/assets/nmj/ida_bagus_ardhi_putra_1x.webp",
+            "link": "https://inbis.primakara.ac.id"
+        },
+        {
+            "name": "Indria Trisni Puspita",
+            "role": "Business Community Lead, Telkom AI Center of Excellence",
+            "image": "/assets/nmj/indria_trisni_puspita.webp",
+            "link": "http://ai-connect.id"
+        },
+        {
+            "name": "Tetsuya Aisyah Rayanti, S.Pt.",
+            "role": "Founder, PANAK.ID",
+            "image": "/assets/nmj/tetsuya_aisyah_rayanti_1x.webp",
+            "link": "https://panak.id"
+        }
+    ],
+    "judges": [
+        {
+            "name": "",
+            "role": "Juri",
+            "image": "",
+            "link": ""
+        },
+        {
+            "name": "",
+            "role": "Juri",
+            "image": "",
+            "link": ""
+        },
+        {
+            "name": "",
+            "role": "Juri",
+            "image": "",
+            "link": ""
+        }
+    ],
+    "sharingSession": [
+        {
+            "name": "",
+            "role": "Sharing Session",
+            "image": "",
+            "link": ""
+        },
+        {
+            "name": "",
+            "role": "Sharing Session",
+            "image": "",
+            "link": ""
+        }
+    ],
+    "sponsors": [],
+    "mediaPartners": []
+}

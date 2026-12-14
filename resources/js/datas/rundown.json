@@ -1,72 +1,113 @@
 [
     {
+        "title": "Technical Meeting",
+        "data": [
+            {
+                "time": "09:00 - 10:00",
+                "duration": "60 menit",
+                "activity": "Check In",
+                "description": "Registrasi peserta Technical Meeting (Senin, 4 Januari 2027)."
+            },
+            {
+                "time": "10:00 - 10:15",
+                "duration": "15 menit",
+                "activity": "Opening by MC",
+                "description": "Pembukaan Technical Meeting."
+            },
+            {
+                "time": "10:15 - 11:15",
+                "duration": "60 menit",
+                "activity": "Sambutan Ketua Panitia & Kaprodi IF",
+                "description": "Sambutan dari ketua panitia dan Kaprodi Informatika."
+            },
+            {
+                "time": "11:15 - 12:15",
+                "duration": "60 menit",
+                "activity": "Penyampaian Teknis Acara & Aturan",
+                "description": "Penjelasan teknis pelaksanaan, timeline, dan peraturan BSC 2026."
+            },
+            {
+                "time": "12:15 - 12:45",
+                "duration": "30 menit",
+                "activity": "QnA",
+                "description": "Sesi tanya jawab peserta dengan panitia."
+            },
+            {
+                "time": "12:45 - 13:00",
+                "duration": "15 menit",
+                "activity": "Closing & Checkout",
+                "description": "Penutupan Technical Meeting."
+            }
+        ]
+    },
+    {
         "title": "Day 1",
         "data": [
             {
                 "time": "08:00 - 08:45",
                 "duration": "45 menit",
                 "activity": "Check In",
-                "description": "Registrasi dan verifikasi kehadiran peserta."
+                "description": "Registrasi peserta (Jumat, 8 Januari 2027)."
             },
             {
-                "time": "08:45 - 09:15",
+                "time": "08:45 - 09:00",
+                "duration": "15 menit",
+                "activity": "Opening by MC",
+                "description": "Pembukaan rangkaian Bali Startup Camp 2026."
+            },
+            {
+                "time": "09:00 - 09:30",
                 "duration": "30 menit",
-                "activity": "Opening Ceremony & Speech",
-                "description": "Pembukaan acara dan sambutan resmi."
+                "activity": "Opening Ceremony",
+                "description": "Seremoni pembukaan dan sambutan."
             },
             {
-                "time": "09:15 - 10:15",
-                "duration": "1 jam",
-                "activity": "Workshop Idea Startup & Problem Validation",
-                "description": "Pembahasan ide startup dan validasi permasalahan."
+                "time": "09:30 - 09:45",
+                "duration": "15 menit",
+                "activity": "Perkenalan Mentor",
+                "description": "Perkenalan mentor dan pembagian kelompok mentoring."
             },
             {
-                "time": "10:15 - 10:25",
-                "duration": "10 menit",
-                "activity": "Presenting a Startup Idea",
-                "description": "Peserta mempresentasikan ide startup."
+                "time": "09:45 - 10:45",
+                "duration": "60 menit",
+                "activity": "Workshop 1: Ideation & Problem Validation",
+                "description": "Menemukan ide startup dan memvalidasi masalah yang ingin diselesaikan."
             },
             {
-                "time": "10:25 - 10:35",
-                "duration": "10 menit",
-                "activity": "Workshop Idea Startup & Problem Validation (Lanjutan)",
-                "description": "Pendalaman materi validasi ide."
-            },
-            {
-                "time": "10:35 - 10:50",
+                "time": "10:45 - 11:00",
                 "duration": "15 menit",
                 "activity": "Coffee Break",
-                "description": "Waktu istirahat dan konsumsi."
+                "description": "Istirahat singkat."
             },
             {
-                "time": "10:50 - 12:05",
-                "duration": "1 jam 15 menit",
-                "activity": "Mentoring Session Idea Startup & Problem Validation",
-                "description": "Sesi mentoring bersama mentor."
+                "time": "11:00 - 12:00",
+                "duration": "60 menit",
+                "activity": "Mentoring Session 1: Ideation & Problem Validation",
+                "description": "Pendampingan intensif, 1 mentor untuk 3 tim."
             },
             {
-                "time": "12:05 - 13:30",
-                "duration": "1 jam 25 menit",
-                "activity": "Break",
+                "time": "12:00 - 13:00",
+                "duration": "60 menit",
+                "activity": "Lunch Break",
                 "description": "Istirahat makan siang."
             },
             {
-                "time": "13:30 - 14:30",
-                "duration": "1 jam",
-                "activity": "Workshop Developing Prototype & User Testing Preparation",
-                "description": "Persiapan prototipe dan user testing."
+                "time": "13:00 - 14:00",
+                "duration": "60 menit",
+                "activity": "Workshop 2: Prototyping & User Testing",
+                "description": "Merancang prototipe dan menyiapkan pengujian ke calon pengguna."
             },
             {
-                "time": "14:30 - 15:45",
-                "duration": "1 jam 15 menit",
-                "activity": "Mentoring Session Developing Prototype & User Testing Preparation",
-                "description": "Pendampingan pengembangan prototipe."
+                "time": "14:00 - 15:00",
+                "duration": "60 menit",
+                "activity": "Mentoring Session 2: Prototyping & User Testing",
+                "description": "Review rancangan prototipe bersama mentor."
             },
             {
-                "time": "15:45 - 16:00",
-                "duration": "15 menit",
-                "activity": "Closing by MC & Checkout User Testing Assignment",
-                "description": "Penutupan hari pertama dan penugasan."
+                "time": "15:00 - 15:30",
+                "duration": "30 menit",
+                "activity": "Closing",
+                "description": "Penutupan hari pertama."
             }
         ]
     },
@@ -74,51 +115,57 @@
         "title": "Day 2",
         "data": [
             {
-                "time": "09:00 - 09:45",
-                "duration": "45 menit",
+                "time": "08:00 - 08:30",
+                "duration": "30 menit",
                 "activity": "Check In",
-                "description": "Registrasi kehadiran hari kedua."
+                "description": "Registrasi peserta (Sabtu, 9 Januari 2027)."
+            },
+            {
+                "time": "08:30 - 08:45",
+                "duration": "15 menit",
+                "activity": "Opening by MC",
+                "description": "Pembukaan hari kedua."
+            },
+            {
+                "time": "08:45 - 09:45",
+                "duration": "60 menit",
+                "activity": "Mentoring Session 3: Final Prototype",
+                "description": "Finalisasi prototipe bersama mentor."
             },
             {
                 "time": "09:45 - 10:00",
                 "duration": "15 menit",
-                "activity": "Opening Day 2",
-                "description": "Pembukaan agenda hari kedua."
+                "activity": "Coffee Break",
+                "description": "Istirahat singkat."
             },
             {
-                "time": "10:00 - 11:15",
-                "duration": "1 jam 15 menit",
-                "activity": "Mentoring Session User Testing Result & Final Prototype",
-                "description": "Evaluasi hasil user testing dan final prototype."
+                "time": "10:00 - 11:00",
+                "duration": "60 menit",
+                "activity": "Workshop 3: Penyusunan Pitch Deck",
+                "description": "Struktur, urutan slide, dan cara menyajikan data dalam pitch deck."
             },
             {
-                "time": "11:15 - 12:00",
-                "duration": "45 menit",
-                "activity": "Final Prototype Startup",
-                "description": "Finalisasi prototype mandiri oleh para peserta"
+                "time": "11:00 - 12:00",
+                "duration": "60 menit",
+                "activity": "Mentoring Session 4: Reviu Pitch Deck",
+                "description": "Review pitch deck tiap tim bersama mentor."
             },
             {
                 "time": "12:00 - 13:00",
-                "duration": "1 jam",
-                "activity": "Break",
-                "description": "Istirahat siang."
+                "duration": "60 menit",
+                "activity": "Lunch Break",
+                "description": "Istirahat makan siang."
             },
             {
-                "time": "13:00 - 14:00",
-                "duration": "1 jam",
-                "activity": "Workshop Business Model & Pitching",
-                "description": "Materi business model dan pitching."
+                "time": "13:00 - 14:15",
+                "duration": "75 menit",
+                "activity": "Finalisasi Pitch Deck",
+                "description": "Penyelesaian dan pengumpulan slide presentasi."
             },
             {
-                "time": "14:00 - 15:15",
-                "duration": "1 jam 15 menit",
-                "activity": "Mentoring Session Business Model & Pitching",
-                "description": "Pendampingan pitching bersama mentor."
-            },
-            {
-                "time": "15:15 - 15:30",
-                "duration": "15 menit",
-                "activity": "Closing by MC & Checkout",
+                "time": "14:15 - 14:45",
+                "duration": "30 menit",
+                "activity": "Closing",
                 "description": "Penutupan hari kedua."
             }
         ]
@@ -130,85 +177,49 @@
                 "time": "08:00 - 08:45",
                 "duration": "45 menit",
                 "activity": "Check In",
-                "description": "Registrasi peserta hari ketiga."
+                "description": "Registrasi peserta (Minggu, 10 Januari 2027)."
             },
             {
-                "time": "08:45 - 08:50",
-                "duration": "5 menit",
-                "activity": "Opening MC Day 3",
-                "description": "Pembukaan acara oleh MC."
+                "time": "08:45 - 09:00",
+                "duration": "15 menit",
+                "activity": "Opening & Briefing Pitching",
+                "description": "Pembukaan dan penjelasan teknis pitching."
             },
             {
-                "time": "08:50 - 09:50",
-                "duration": "1 jam",
-                "activity": "Sharing Session with Founder",
-                "description": "Sesi berbagi pengalaman bersama founder."
+                "time": "09:00 - 10:00",
+                "duration": "60 menit",
+                "activity": "Sharing Session",
+                "description": "Diskusi santai bersama 2 narasumber."
             },
             {
-                "time": "09:50 - 09:55",
-                "duration": "5 menit",
-                "activity": "Announce Team Pitching",
-                "description": "Pengumuman urutan tim pitching."
-            },
-            {
-                "time": "09:55 - 10:10",
+                "time": "10:00 - 10:15",
                 "duration": "15 menit",
                 "activity": "Coffee Break",
                 "description": "Istirahat singkat."
             },
             {
-                "time": "10:10 - 10:40",
+                "time": "10:15 - 12:45",
+                "duration": "150 menit",
+                "activity": "Pitching Session 1",
+                "description": "Presentasi di depan juri: 5 menit presentasi + 3 menit tanya jawab per tim."
+            },
+            {
+                "time": "12:45 - 13:45",
+                "duration": "60 menit",
+                "activity": "Lunch Break",
+                "description": "Istirahat makan siang."
+            },
+            {
+                "time": "13:45 - 16:15",
+                "duration": "150 menit",
+                "activity": "Pitching Session 2",
+                "description": "Lanjutan presentasi tim di depan juri."
+            },
+            {
+                "time": "16:15 - 16:45",
                 "duration": "30 menit",
-                "activity": "Sharing by Wardah",
-                "description": "Sesi sharing dari Wardah."
-            },
-            {
-                "time": "10:40 - 10:50",
-                "duration": "10 menit",
-                "activity": "Perkenalan Juri",
-                "description": "Perkenalan para juri."
-            },
-            {
-                "time": "10:50 - 12:00",
-                "duration": "1 jam 10 menit",
-                "activity": "Pitching Sesi 1",
-                "description": "Pitching 14 tim."
-            },
-            {
-                "time": "12:00 - 13:00",
-                "duration": "1 jam",
-                "activity": "Break Lunch Time",
-                "description": "Istirahat siang."
-            },
-            {
-                "time": "13:00 - 13:15",
-                "duration": "15 menit",
-                "activity": "Hiburan UKM Musik",
-                "description": "Hiburan special dari UKM Musik Primakara"
-            },
-            {
-                "time": "13:15 - 15:00",
-                "duration": "1 jam 45 menit",
-                "activity": "Pitching Sesi 2",
-                "description": "Pitching 21 tim."
-            },
-            {
-                "time": "15:00 - 15:20",
-                "duration": "20 menit",
-                "activity": "Hiburan UKM Dance",
-                "description": "Hiburan special dari UKM Dance Primakara"
-            },
-            {
-                "time": "15:20 - 15:55",
-                "duration": "35 menit",
-                "activity": "Awarding & Closing Statement",
-                "description": "Sesi penutupan dan penghargaan acara."
-            },
-            {
-                "time": "15:55 - 16:00",
-                "duration": "5 menit",
-                "activity": "Check Out",
-                "description": "Checkout kepulangan peserta"
+                "activity": "Awarding & Closing",
+                "description": "Pengumuman pemenang dan penutupan Bali Startup Camp 2026."
             }
         ]
     }
