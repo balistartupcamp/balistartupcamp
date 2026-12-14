@@ -1,0 +1,25 @@
+{
+    "name": "Bali Startup Camp 2026",
+    "shortName": "BSC 2026",
+    "theme": "Ideas to Reality",
+    "date": "8 - 10 Januari 2027",
+    "venue": "Aula Lt. 4 Primakara University",
+    "teamSize": "Untuk 4 - 5 orang per tim",
+    "registrationUrl": "",
+    "registrationMessage": "Halo kak, saya ingin mendaftar Bali Startup Camp 2026",
+    "helpMessage": "Halo kak, saya perlu bantuan terkait BSC 2026",
+    "sponsorMessage": "Halo kak, saya tertarik menjadi sponsor / media partner BSC 2026",
+    "admins": [
+        {
+            "name": "Evan",
+            "phone": "6289504234657"
+        }
+    ],
+    "socials": {
+        "website": "https://balistartup.com",
+        "instagram": "https://www.instagram.com/bali.startup/",
+        "facebook": "https://web.facebook.com/primakara/",
+        "youtube": "https://www.youtube.com/@balistartupcamp4465",
+        "tiktok": "https://www.tiktok.com/@primakara.univ"
+    }
+}
